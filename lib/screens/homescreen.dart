@@ -9,12 +9,13 @@ import 'package:news_app/widgets/caegory_item.dart';
 import 'package:news_app/widgets/category_list_view.dart';
 class Homescreen extends StatefulWidget {
   const Homescreen({super.key});
-
+  
   @override
   State<Homescreen> createState() => _HomescreenState();
 }
 
 class _HomescreenState extends State<Homescreen> {
+   bool isExpanded = false;
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
