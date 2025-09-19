@@ -13,6 +13,7 @@ class CategoryListView extends StatelessWidget {
               itemBuilder: (context,index){
                           return CategoryItem(x: newsCategory[index]);
                 },
+                itemCount: newsCategory.length,
             ),
           ) ;
   }
